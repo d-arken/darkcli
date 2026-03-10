@@ -2,7 +2,7 @@ services:
   darkcli:
     build: .
     ports:
-      - "22:22"
+      - "2222:22"
     volumes:
       - ssh_keys:/app/.ssh
     restart: unless-stopped
